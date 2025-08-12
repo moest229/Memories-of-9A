@@ -1,0 +1,116 @@
+/* Reset dan dasar */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  text-align: center;
+  height: 100vh;
+  overflow: hidden;
+  animation: rainbow 10s infinite linear;
+}
+
+@keyframes rainbow {
+    0% { background: #ff9a9e; }
+    25% { background: #fad0c4; }
+    50% { background: #fbc2eb; }
+    75% { background: #a1c4fd; }
+    100% { background: #ff9a9e; }
+}
+/* Kontainer halaman */
+.container {
+  display: none;
+  height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.container.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Pusatkan semua konten */
+.centered {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Judul dan teks */
+.judul {
+  font-size: 2.5em;
+  color: #0F1A46;
+  margin-bottom: 10px;
+}
+
+.deskripsi {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.judul-halaman,
+.judul-penutup {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.isi-penutup {
+  font-size: 1em;
+  line-height: 1.6;
+  max-width: 400px;
+  margin: 10px auto;
+}
+
+/* Tombol */
+button {
+  padding: 12px 24px;
+  font-size: 1em;
+  background-color: #0F1A46;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 8px;
+  width: 100%;
+  max-width: 300px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Foto vertikal */
+.foto-vertikal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.foto-vertikal img {
+  width: 90%;
+  max-width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: goyang 1.5s infinite ease-in-out alternate;
+}
+
+/* Animasi goyang */
+@keyframes goyang {
+  0% { transform: rotate(-2deg); }
+  100% { transform: rotate(2deg); }
+}
+
+/* Navigasi */
+.navigasi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

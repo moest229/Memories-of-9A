@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memories Album</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sampul -->
+  <div class="container active" id="page1">
+    <div class="centered">
+      <h1 class="judul">Fragments of Us</h1>
+      <p class="deskripsi">Memories bukan tentang mengingat masa lalu, tapi tentang menghargai bahwa kita pernah ada di sana.
+Setiap gambar adalah bukti bahwa waktu pernah berhenti sejenak untuk kita.
+</p>
+      <button onclick="goToPage(2)">📖 Lihat Album</button>
+    </div>
+  </div>
+
+  <!-- Halaman Foto 1 -->
+  <div class="container" id="page2">
+    <div class="centered">
+      <h2 class="judul-halaman">The Color of Time</h2>
+      <div class="foto-vertikal">
+        <img src="https://www.upload.ee/image/18466068/1754998509927.jpg" alt="Foto 1">
+        <img src="https://www.upload.ee/image/18465742/IMG-20241002-WA0022.jpg" alt="Foto 2">
+        <img src="https://www.upload.ee/image/18466073/1754998583282.jpg" alt="Foto 3">
+      </div>
+      <div class="navigasi">
+        <button onclick="goToPage(1)">⬅️ Kembali</button>
+        <button onclick="goToPage(3)">➡️ Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Halaman Foto 2 -->
+  <div class="container" id="page3">
+    <div class="centered">
+      <h2 class="judul-halaman">Through the Lens</h2>
+      <div class="foto-vertikal">
+        <img src="https://www.upload.ee/image/18466076/1754996496703.jpg" alt="Foto 4">
+        <img src="https://www.upload.ee/image/18465723/IMG-20250604-WA0032.jpg" alt="Foto 5">
+        <img src="https://www.upload.ee/image/18466149/1754998642878__1_.jpg" alt="Foto 6">
+      </div>
+      <div class="navigasi">
+        <button onclick="goToPage(2)">⬅️ Sebelumnya</button>
+        <button onclick="goToPage(4)">➡️ Lanjut</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Halaman Foto 3 -->
+  <div class="container" id="page4">
+    <div class="centered">
+      <h2 class="judul-halaman">Captured Light</h2>
+      <div class="foto-vertikal">
+        <img src="https://www.upload.ee/image/18466082/IMG-20250604-WA0049.jpg" alt="Foto 7">
+        <img src="https://www.upload.ee/image/18466084/IMG-20250604-WA0064.jpg" alt="Foto 8">
+        <img src="https://www.upload.ee/image/18466086/1754998692438.jpg" alt="Foto 9">
+      </div>
+      <div class="navigasi">
+        <button onclick="goToPage(3)">⬅️ Sebelumnya</button>
+        <button onclick="goToPage(5)">➡️ Penutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Penutup -->
+  <div class="container" id="page5">
+    <div class="centered">
+      <h2 class="judul-penutup">Akhir dari Sebuah Perjalanan</h2>
+      <p class="isi-penutup">
+        Terima kasih telah melihat album ini.</p>
+        <p class="isi-penutup">“Kalau kamu ketawa, berarti kenangan ini berhasil.
+        Kalau kamu kangen, berarti kamu bagian dari cerita.
+        Sampai ketemu di episode berikutnya!”</p>
+      <p class="note">jangan lupa bernafas📸</p>
+      <button onclick="goToPage(1)">🔁 Kembali ke Awal</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
